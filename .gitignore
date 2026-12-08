@@ -1,0 +1,17 @@
+# Local secrets / environment
+.env
+.env.local
+
+# Build & test output
+bin/
+*.test
+*.out
+coverage.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Claude Code local settings
+.claude/settings.local.json
