@@ -1,0 +1,13 @@
+.git
+.env
+.env.*
+!.env.example
+.idea
+.vscode
+*.test
+*.out
+bin/
+Dockerfile
+docker-compose.yml
+README.md
+CLAUDE.md
